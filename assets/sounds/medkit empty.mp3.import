@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cs2kc2f7f4j8q"
+path="res://.godot/imported/medkit empty.mp3-63f6852fa2a65c819b26d15a08ae6f23.mp3str"
+
+[deps]
+
+source_file="res://assets/sounds/medkit empty.mp3"
+dest_files=["res://.godot/imported/medkit empty.mp3-63f6852fa2a65c819b26d15a08ae6f23.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
